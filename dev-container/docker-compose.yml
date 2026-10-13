@@ -20,6 +20,8 @@ services:
   searxng:
     image: searxng/searxng:latest
     environment:
+      # Granian defaults to ::, which fails on hosts without IPv6 support.
+      - GRANIAN_HOST=0.0.0.0
       - SEARXNG_PORT=8100
     volumes:
       - ./searxng/settings.yml:/etc/searxng/settings.yml:ro
