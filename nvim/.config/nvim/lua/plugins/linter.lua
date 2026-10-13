@@ -10,6 +10,9 @@ return {
           -- "--dialect=postgres",
         },
       },
+      ["markdownlint-cli2"] = {
+        args = { "--config", vim.fn.stdpath("config") .. "/.markdownlint-cli2.yaml", "-" },
+      },
     },
   },
 }
