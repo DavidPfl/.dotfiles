@@ -54,7 +54,11 @@ sandbox:
     - host_path: ~/.dotfiles/pi
       guest_path: /tmp/.dotfiles/pi
     # Java resolves user.home from the node user's passwd entry (/home/node),
-    # not HOME=/tmp. Maven reads its user settings from that path.
+    # not HOME=/tmp. Maven reads its user settings from that path. workmux
+    # aborts if the host file is missing, so ~/.m2/settings.xml is always kept
+    # present: machines without real user settings symlink it to the dotfiles
+    # fallback maven/.m2/settings.xml (empty but valid); machines with real
+    # settings keep their own file and this mount picks it up unchanged.
     - host_path: ~/.m2/settings.xml
       guest_path: /home/node/.m2/settings.xml
   container:

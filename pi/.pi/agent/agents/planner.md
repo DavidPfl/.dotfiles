@@ -3,6 +3,8 @@ name: planner
 description: Creates implementation plans from context and requirements
 tools: read, grep, find, ls
 model:
+  - openai-codex/gpt-6.2-sol
+  - openai-codex/gpt-6.1-sol
   - github-copilot/claude-opus-5.5
   - opencode-go/glm-5.3-flash
 ---

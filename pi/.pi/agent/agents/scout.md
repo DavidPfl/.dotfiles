@@ -3,6 +3,8 @@ name: scout
 description: Fast codebase recon that returns compressed context for handoff to other agents
 tools: read, grep, find, ls, bash
 model:
+  - openai-codex/gpt-6-luna
+  - openai-codex/gpt-5.6-luna
   - deepseek-v4.1-flash
   - github-copilot/gpt-6-luna
   - github-copilot/claude-sonnet-5

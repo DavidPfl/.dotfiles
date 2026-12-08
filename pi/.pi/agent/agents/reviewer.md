@@ -3,6 +3,8 @@ name: reviewer
 description: Code review specialist for quality and security analysis
 tools: read, grep, find, ls, bash
 model:
+  - openai-codex/gpt-6.2-sol
+  - openai-codex/gpt-6.1-sol
   - github-copilot/claude-opus-5.5
   - opencode-go/glm-5.3-flash
 ---
